@@ -55,7 +55,7 @@ function Sidebar() {
     <aside className="flex flex-col rounded-none w-[35rem] h-screen p-3 bg-white shadow-xl shadow-gray-200 -translate-x-full transform transition-transform duration-150 ease-in lg:translate-x-0 lg:shadow-md ">
       <header className="flex flex-col mb-4 pr-1 border-b py-2 w-full">
         <a
-          href="https://github.com/openindoormap/openindoormaps"
+          href="https://github.com/rahulprakash0898/Khoj/tree/main/Indoor-WayFinder"
           target="_blank"
           rel="noreferrer"
           className="font-semibold text-blue-800 text-xs"
